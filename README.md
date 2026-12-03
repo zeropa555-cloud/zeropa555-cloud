@@ -19,7 +19,8 @@ I design and code my own games, mostly **co-op, asymmetric multiplayer, strategy
 | **[DÉJÀ RUN](https://github.com/zeropa555-cloud/D-J-RUN)** | Online co-op: one runs blind in the dark, one sees 3 seconds ahead | Unity 6 · Netcode | [Play](https://muhammedaliyev.itch.io/deja-run) |
 | **[DECKORATE](https://github.com/zeropa555-cloud/DECKORATE)** | 2–4 player 3D LAN party game: grab cards, steal them, paint the arena | Unity 6 · Netcode | [Play](https://muhammedaliyev.itch.io/deckorate) |
 | **[İZ](https://github.com/zeropa555-cloud/IZ)** | Online 1v1 / 2v2 trap game: the warden reads the runner's past paths | Unity 6 · Netcode · team | |
-| **[Mahalle Postası](https://github.com/zeropa555-cloud/Muhtar-Bey-Mahalle-Postas-)** | Cozy top-down delivery game in an old Istanbul neighbourhood | Unity 6 · solo | [Play](https://muhammedaliyev.itch.io/mahalle-postasi) |
+| **[Muhtar Bey: Tepsi Kayağı](https://github.com/zeropa555-cloud/Muhtar-Bey-Tepsi-Kayagi)** | Winter sledding game in snowy old Istanbul: ride a tea tray, flip for points | Unity 6 · solo · built on a Udemy course project | |
+| **[Mahalle Postası](https://github.com/zeropa555-cloud/Muhtar-Bey-Mahalle-Postas-)** | Cozy top-down delivery game in an old Istanbul neighbourhood | Unity 6 · solo · built on a Udemy course project | [Play](https://muhammedaliyev.itch.io/mahalle-postasi) |
 
 **C games** (console + raylib pixel editions): [Front Lock](https://muhammedaliyev.itch.io/front-lock-visual-edition) · [Prison Escape](https://muhammedaliyev.itch.io/prison-escape-pixel-edition) · [Special Serpent](https://muhammedaliyev.itch.io/special-serpent-pixel-edition)
 
